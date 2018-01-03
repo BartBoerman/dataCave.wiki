@@ -1,3 +1,6 @@
+**R with GitHub**
+[Happy git](http://happygitwithr.com/)
+
 **R Cheat sheets**
 
 [Collection provided by R Studio](https://www.rstudio.com/resources/cheatsheets/)
