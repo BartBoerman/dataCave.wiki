@@ -18,16 +18,16 @@
 
 [R Graph gallery](https://www.r-graph-gallery.com/)
 
-** Binning **
+**Binning**
 
-[From continuous to categorical]https://www.r-bloggers.com/from-continuous-to-categorical/
+[From continuous to categorical](https://www.r-bloggers.com/from-continuous-to-categorical/)
 
-[With package smbinning]http://blog.revolutionanalytics.com/2015/03/r-package-smbinning-optimal-binning-for-scoring-modeling.html
+[With package smbinning](http://blog.revolutionanalytics.com/2015/03/r-package-smbinning-optimal-binning-for-scoring-modeling.html)
 
-** Ensemble of machine learning algorithmes **
+**Ensemble of machine learning algorithmes**
 
-[Introduction with code in R]https://www.analyticsvidhya.com/blog/2017/02/introduction-to-ensembling-along-with-implementation-in-r/
+[Introduction with code in R](https://www.analyticsvidhya.com/blog/2017/02/introduction-to-ensembling-along-with-implementation-in-r/)
 
-[How to Build an Ensemble Of Machine Learning Algorithms in R with Caret]http://machinelearningmastery.com/machine-learning-ensembles-with-r/
+[How to Build an Ensemble Of Machine Learning Algorithms in R with Caret](http://machinelearningmastery.com/machine-learning-ensembles-with-r/)
 
-[Ensemble methods]http://www.listendata.com/2015/08/ensemble-learning-stacking-blending.html
+[Ensemble methods](http://www.listendata.com/2015/08/ensemble-learning-stacking-blending.html)
