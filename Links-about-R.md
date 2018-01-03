@@ -7,6 +7,7 @@
 [Collection provided by R Studio](https://www.rstudio.com/resources/cheatsheets/)
 
 **R Data table**
+[Data analyis the data table way](https://www.datacamp.com/courses/data-analysis-the-data-table-way)
 
 [Introduction](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html)
 
