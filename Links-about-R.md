@@ -17,3 +17,11 @@
 **R Visualizations**
 
 [R Graph gallery](https://www.r-graph-gallery.com/)
+
+** Ensemble of machine learning algorithmes
+
+[Introduction with code in R]https://www.analyticsvidhya.com/blog/2017/02/introduction-to-ensembling-along-with-implementation-in-r/
+
+[How to Build an Ensemble Of Machine Learning Algorithms in R with Caret]http://machinelearningmastery.com/machine-learning-ensembles-with-r/
+
+[Ensemble methods]http://www.listendata.com/2015/08/ensemble-learning-stacking-blending.html
