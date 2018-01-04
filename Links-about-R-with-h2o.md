@@ -1,6 +1,6 @@
 **R h2o installation**
 
-[Download and installing](http://docs.h2o.ai/h2o/latest-stable/h2o-docs/downloading.html#)
+* [Download and installing](http://docs.h2o.ai/h2o/latest-stable/h2o-docs/downloading.html#)
 
 **R h2o Algorithmes**
 
@@ -12,7 +12,7 @@
 * [Deep Learning Neural Networks (ANN, DNN, MLP)](http://docs.h2o.ai/h2o/latest-stable/h2o-docs/data-science/deep-learning.html)
 
 **R h20 model tuning**
-[GBM tuning](https://blog.h2o.ai/2016/06/h2o-gbm-tuning-tutorial-for-r/)
+* [GBM tuning](https://blog.h2o.ai/2016/06/h2o-gbm-tuning-tutorial-for-r/)
 
 **R h2o stacking**
 [Stacking](https://github.com/h2oai/h2o-tutorials/blob/master/tutorials/ensembles-stacking/h2oEnsemble_tutorial.md)
