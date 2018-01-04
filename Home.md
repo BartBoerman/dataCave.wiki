@@ -1,3 +1,3 @@
 Welcome to the dataCave wiki, just started....
 
-![](/images/CRISP-DM_Process_Diagram.png)
+[[/images/CRISP-DM_Process_Diagram.png|CRISP-DM Process Diagram]]
