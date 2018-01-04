@@ -1,38 +1,30 @@
 **R with GitHub**
 
-[Happy git](http://happygitwithr.com/)
+* [Happy git](http://happygitwithr.com/)
 
 **R Cheat sheets**
 
-[Collection provided by R Studio](https://www.rstudio.com/resources/cheatsheets/)
+* [Collection provided by R Studio](https://www.rstudio.com/resources/cheatsheets/)
 
 **R Data table**
-[Data analyis the data table way](https://www.datacamp.com/courses/data-analysis-the-data-table-way)
-
-[Introduction](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html)
-
-[Wiki](https://github.com/Rdatatable/data.table/wiki/Getting-started)
-
-[R documentation](https://www.rdocumentation.org/packages/data.table/versions/1.10.4-2/topics/data.table-package)
-
-[Data manipulation](http://www.carlboettiger.info/2012/02/12/elegant-fast-data-manipulation-with-data-table.html)
-
-[Summary statistics](http://blog.yhat.com/posts/fast-summary-statistics-with-data-dot-table.html)
+* [Data analyis the data table way](https://www.datacamp.com/courses/data-analysis-the-data-table-way)
+* [Introduction](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html)
+* [Wiki](https://github.com/Rdatatable/data.table/wiki/Getting-started)
+* [R documentation](https://www.rdocumentation.org/packages/data.table/versions/1.10.4-2/topics/data.table-package)
+* [Data manipulation](http://www.carlboettiger.info/2012/02/12/elegant-fast-data-manipulation-with-data-table.html)
+* [Summary statistics](http://blog.yhat.com/posts/fast-summary-statistics-with-data-dot-table.html)
 
 **R Visualizations**
 
-[R Graph gallery](https://www.r-graph-gallery.com/)
+* [R Graph gallery](https://www.r-graph-gallery.com/)
 
 **Binning**
 
-[From continuous to categorical](https://www.r-bloggers.com/from-continuous-to-categorical/)
-
-[With package smbinning](http://blog.revolutionanalytics.com/2015/03/r-package-smbinning-optimal-binning-for-scoring-modeling.html)
+* [From continuous to categorical](https://www.r-bloggers.com/from-continuous-to-categorical/)
+* [With package smbinning](http://blog.revolutionanalytics.com/2015/03/r-package-smbinning-optimal-binning-for-scoring-modeling.html)
 
 **Ensemble of machine learning algorithmes**
 
-[Introduction with code in R](https://www.analyticsvidhya.com/blog/2017/02/introduction-to-ensembling-along-with-implementation-in-r/)
-
-[How to Build an Ensemble Of Machine Learning Algorithms in R with Caret](http://machinelearningmastery.com/machine-learning-ensembles-with-r/)
-
-[Ensemble methods](http://www.listendata.com/2015/08/ensemble-learning-stacking-blending.html)
+* [Introduction with code in R](https://www.analyticsvidhya.com/blog/2017/02/introduction-to-ensembling-along-with-implementation-in-r/)
+* [How to Build an Ensemble Of Machine Learning Algorithms in R with Caret](http://machinelearningmastery.com/machine-learning-ensembles-with-r/)
+* [Ensemble methods](http://www.listendata.com/2015/08/ensemble-learning-stacking-blending.html)
