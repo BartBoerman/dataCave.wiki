@@ -1,1 +1,3 @@
 Welcome to the dataCave wiki, just started....
+
+[[images/CRISP-DM.jpg]]
