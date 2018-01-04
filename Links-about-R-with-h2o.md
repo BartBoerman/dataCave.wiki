@@ -15,4 +15,4 @@
 * [GBM tuning](https://blog.h2o.ai/2016/06/h2o-gbm-tuning-tutorial-for-r/)
 
 **R h2o stacking**
-[Stacking](https://github.com/h2oai/h2o-tutorials/blob/master/tutorials/ensembles-stacking/h2oEnsemble_tutorial.md)
+* [Stacking](https://github.com/h2oai/h2o-tutorials/blob/master/tutorials/ensembles-stacking/h2oEnsemble_tutorial.md)
