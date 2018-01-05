@@ -6,6 +6,9 @@
 
 * [Collection provided by R Studio](https://www.rstudio.com/resources/cheatsheets/)
 
+**R Statistics** 
+* [Elementary statistics](http://www.r-tutor.com/elementary-statistics)
+
 **R Data table**
 * [Data analyis the data table way](https://www.datacamp.com/courses/data-analysis-the-data-table-way)
 * [Introduction](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html)
@@ -20,16 +23,16 @@
 * [remove variable with Caret package](https://campus.datacamp.com/courses/machine-learning-toolbox/preprocessing-your-data?ex=13)
 
 **R Visualizations**
-
 * [R Graph gallery](https://www.r-graph-gallery.com/)
 
 **R Binning**
-
 * [From continuous to categorical](https://www.r-bloggers.com/from-continuous-to-categorical/)
 * [With package smbinning](http://blog.revolutionanalytics.com/2015/03/r-package-smbinning-optimal-binning-for-scoring-modeling.html)
 
-**R Ensemble of machine learning algorithmes**
+**R Pre-processing**
+* [Pre-processing with caret (dummy, scale, variance and more)](https://r-forge.r-project.org/scm/viewvc.php/*checkout*/www/preprocess.html?revision=894&root=caret)
 
+**R Ensemble of machine learning algorithmes**
 * [Introduction with code in R](https://www.analyticsvidhya.com/blog/2017/02/introduction-to-ensembling-along-with-implementation-in-r/)
 * [How to Build an Ensemble Of Machine Learning Algorithms in R with Caret](http://machinelearningmastery.com/machine-learning-ensembles-with-r/)
 * [Ensemble methods](http://www.listendata.com/2015/08/ensemble-learning-stacking-blending.html)
