@@ -23,7 +23,8 @@
 * [Remove variable with Caret package](https://campus.datacamp.com/courses/machine-learning-toolbox/preprocessing-your-data?ex=13)
 
 **R Visualizations**
-* [R Graph gallery](https://www.r-graph-gallery.com/)
+* [Graph gallery](https://www.r-graph-gallery.com/)
+* [Harvard tutorials](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html)
 
 **R Binning**
 * [From continuous to categorical](https://www.r-bloggers.com/from-continuous-to-categorical/)
