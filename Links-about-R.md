@@ -25,6 +25,7 @@
 **R Visualizations**
 * [Graph gallery](https://www.r-graph-gallery.com/)
 * [Harvard tutorials](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html)
+* [Interactive tables in html](https://rstudio.github.io/DT/)
 
 **R Binning**
 * [From continuous to categorical](https://www.r-bloggers.com/from-continuous-to-categorical/)
