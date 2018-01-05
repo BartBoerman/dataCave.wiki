@@ -18,9 +18,9 @@
 * [Summary statistics](http://blog.yhat.com/posts/fast-summary-statistics-with-data-dot-table.html)
 
 **R (near) zero variance**
-* [about zero variance](https://tgmstat.wordpress.com/2014/03/06/near-zero-variance-predictors/)
-* [should you remove them?](https://datascience.stackexchange.com/questions/24678/should-columns-with-close-to-zero-variance-be-removed-before-or-after-one-hot-en)
-* [remove variable with Caret package](https://campus.datacamp.com/courses/machine-learning-toolbox/preprocessing-your-data?ex=13)
+* [About zero variance](https://tgmstat.wordpress.com/2014/03/06/near-zero-variance-predictors/)
+* [Should you remove them?](https://datascience.stackexchange.com/questions/24678/should-columns-with-close-to-zero-variance-be-removed-before-or-after-one-hot-en)
+* [Remove variable with Caret package](https://campus.datacamp.com/courses/machine-learning-toolbox/preprocessing-your-data?ex=13)
 
 **R Visualizations**
 * [R Graph gallery](https://www.r-graph-gallery.com/)
