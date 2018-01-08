@@ -2,6 +2,9 @@
 
 * [Happy git](http://happygitwithr.com/)
 
+**R on Ubuntu**
+[Install R](http://www.datascienceriot.com/r/install-ubuntu16/)
+
 **R Cheat sheets**
 
 * [Collection provided by R Studio](https://www.rstudio.com/resources/cheatsheets/)
