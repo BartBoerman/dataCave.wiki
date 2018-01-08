@@ -28,6 +28,7 @@
 * [Harvard tutorials](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html)
 * [Interactive tables in html](https://rstudio.github.io/DT/)
 * [Arrange graphs in grid](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/#required-r-package)
+* [Grid extra](https://cran.r-project.org/web/packages/gridExtra/vignettes/arrangeGrob.html)
 
 **R Binning**
 * [From continuous to categorical](https://www.r-bloggers.com/from-continuous-to-categorical/)
