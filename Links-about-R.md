@@ -29,7 +29,7 @@
 * [Grid extra](https://cran.r-project.org/web/packages/gridExtra/vignettes/arrangeGrob.html)
 
 **R Markdown**
-[html widgets for R](http://www.htmlwidgets.org/showcase_datatables.html)
+* [html widgets for R](http://www.htmlwidgets.org/showcase_datatables.html)
 
 **R (near) zero variance**
 * [About zero variance](https://tgmstat.wordpress.com/2014/03/06/near-zero-variance-predictors/)
