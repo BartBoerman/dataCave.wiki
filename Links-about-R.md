@@ -9,6 +9,7 @@
 
 **R Statistics** 
 * [Elementary statistics](http://www.r-tutor.com/elementary-statistics)
+* [Simple Linear Regression, example with box-cox transform](https://rstudio-pubs-static.s3.amazonaws.com/63893_9f6bc9cd73ad47aab3aa85d0193244d9.html)
 * [From Data to Decisions, The University of Texas at Austin](http://www.lithoguru.com/scientist/statistics/course.html)
 * [Statistical learning, Stanford University](https://online.stanford.edu/course/statistical-learning-self-paced)
 
@@ -20,17 +21,17 @@
 * [Data manipulation](http://www.carlboettiger.info/2012/02/12/elegant-fast-data-manipulation-with-data-table.html)
 * [Summary statistics](http://blog.yhat.com/posts/fast-summary-statistics-with-data-dot-table.html)
 
-**R (near) zero variance**
-* [About zero variance](https://tgmstat.wordpress.com/2014/03/06/near-zero-variance-predictors/)
-* [Should you remove them?](https://datascience.stackexchange.com/questions/24678/should-columns-with-close-to-zero-variance-be-removed-before-or-after-one-hot-en)
-* [Remove variable with Caret package](https://campus.datacamp.com/courses/machine-learning-toolbox/preprocessing-your-data?ex=13)
-
 **R Visualizations**
 * [Graph gallery](https://www.r-graph-gallery.com/)
 * [Harvard tutorials](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html)
 * [Interactive tables in html](https://rstudio.github.io/DT/)
 * [Arrange graphs in grid](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/#required-r-package)
 * [Grid extra](https://cran.r-project.org/web/packages/gridExtra/vignettes/arrangeGrob.html)
+
+**R (near) zero variance**
+* [About zero variance](https://tgmstat.wordpress.com/2014/03/06/near-zero-variance-predictors/)
+* [Should you remove them?](https://datascience.stackexchange.com/questions/24678/should-columns-with-close-to-zero-variance-be-removed-before-or-after-one-hot-en)
+* [Remove variable with Caret package](https://campus.datacamp.com/courses/machine-learning-toolbox/preprocessing-your-data?ex=13)
 
 **R Binning**
 * [From continuous to categorical](https://www.r-bloggers.com/from-continuous-to-categorical/)
