@@ -21,15 +21,15 @@
 * [Data manipulation](http://www.carlboettiger.info/2012/02/12/elegant-fast-data-manipulation-with-data-table.html)
 * [Summary statistics](http://blog.yhat.com/posts/fast-summary-statistics-with-data-dot-table.html)
 
-**R Visualizations**
+**R Visualizations (plotting)**
 * [Graph gallery](https://www.r-graph-gallery.com/)
 * [Harvard tutorials](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html)
-* [Interactive tables in html](https://rstudio.github.io/DT/)
 * [Arrange graphs in grid](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/#required-r-package)
 * [Grid extra](https://cran.r-project.org/web/packages/gridExtra/vignettes/arrangeGrob.html)
 
 **R Markdown**
 * [html widgets for R](http://www.htmlwidgets.org/showcase_datatables.html)
+* [Interactive tables in html](https://rstudio.github.io/DT/)
 
 **R (near) zero variance**
 * [About zero variance](https://tgmstat.wordpress.com/2014/03/06/near-zero-variance-predictors/)
