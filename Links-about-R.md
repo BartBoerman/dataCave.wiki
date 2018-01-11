@@ -10,6 +10,7 @@
 **R Statistics** 
 * [Elementary statistics](http://www.r-tutor.com/elementary-statistics)
 * [Chris Mack, The University of Texas at Austin](http://www.lithoguru.com/scientist/statistics/course.html)
+* [Statistical learning, Stanford University](https://online.stanford.edu/course/statistical-learning-self-paced)
 
 **R Data table**
 * [Data analyis the data table way](https://www.datacamp.com/courses/data-analysis-the-data-table-way)
