@@ -28,6 +28,9 @@
 * [Arrange graphs in grid](http://www.sthda.com/english/articles/24-ggpubr-publication-ready-plots/81-ggplot2-easy-way-to-mix-multiple-graphs-on-the-same-page/#required-r-package)
 * [Grid extra](https://cran.r-project.org/web/packages/gridExtra/vignettes/arrangeGrob.html)
 
+**R Markdown**
+[html widgets for R](http://www.htmlwidgets.org/showcase_datatables.html)
+
 **R (near) zero variance**
 * [About zero variance](https://tgmstat.wordpress.com/2014/03/06/near-zero-variance-predictors/)
 * [Should you remove them?](https://datascience.stackexchange.com/questions/24678/should-columns-with-close-to-zero-variance-be-removed-before-or-after-one-hot-en)
