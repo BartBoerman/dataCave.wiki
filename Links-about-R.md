@@ -43,6 +43,7 @@
 **R Pre-processing**
 * [Pre-processing with caret (dummy, scale, variance and more)](https://r-forge.r-project.org/scm/viewvc.php/*checkout*/www/preprocess.html?revision=894&root=caret)
 * [dummy variables, performance considerations](https://rsangole.netlify.com/post/dummy-variables-one-hot-encoding/#why-do-we-need-dummy-variables)
+* [dummy variables, packages](https://www.r-bloggers.com/encoding-categorical-variables-one-hot-and-beyond/)
 
 **R Ensemble of machine learning algorithmes**
 * [Introduction with code in R](https://www.analyticsvidhya.com/blog/2017/02/introduction-to-ensembling-along-with-implementation-in-r/)
