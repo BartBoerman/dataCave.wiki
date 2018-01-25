@@ -1,5 +1,5 @@
 ##  Useful links
 
-* [Data science in general](../wiki/Links-about-data-science-in-general)
-* [About R](../wiki/Links-about-R)
-* [About R with h2o.ai](../wiki/Links-about-R-with-h2o)
+* [General knowledge](../wiki/Links-about-data-science-in-general)
+* [Apply with R](../wiki/Links-about-R)
+* [Apply with R and h2o.ai](../wiki/Links-about-R-with-h2o)
