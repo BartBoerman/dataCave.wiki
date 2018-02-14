@@ -45,6 +45,9 @@
 * [dummy variables, performance considerations](https://rsangole.netlify.com/post/dummy-variables-one-hot-encoding/#why-do-we-need-dummy-variables)
 * [dummy variables, packages](https://www.r-bloggers.com/encoding-categorical-variables-one-hot-and-beyond/)
 
+**R Algorithmes**
+[Random forest packages compared](https://www.linkedin.com/pulse/different-random-forest-packages-r-madhur-modi/)
+
 **R Ensemble of machine learning algorithmes**
 * [Introduction with code in R](https://www.analyticsvidhya.com/blog/2017/02/introduction-to-ensembling-along-with-implementation-in-r/)
 * [How to Build an Ensemble Of Machine Learning Algorithms in R with Caret](http://machinelearningmastery.com/machine-learning-ensembles-with-r/)
