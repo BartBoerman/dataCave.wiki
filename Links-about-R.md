@@ -46,7 +46,7 @@
 * [dummy variables, packages](https://www.r-bloggers.com/encoding-categorical-variables-one-hot-and-beyond/)
 
 **R Algorithmes**
-[Random forest packages compared](https://www.linkedin.com/pulse/different-random-forest-packages-r-madhur-modi/)
+* [Random forest packages compared](https://www.linkedin.com/pulse/different-random-forest-packages-r-madhur-modi/)
 
 **R Ensemble of machine learning algorithmes**
 * [Introduction with code in R](https://www.analyticsvidhya.com/blog/2017/02/introduction-to-ensembling-along-with-implementation-in-r/)
